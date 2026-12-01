@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 import { getActiveSocialLinks, getWhatsAppUrl, hasRealEmail, siteConfig } from "@/config/site";
@@ -5,7 +6,13 @@ import { faqs as homeFaqs } from "@/content/home";
 import { landings, type FaqItem } from "@/content/landings";
 
 import { Logo, WhatsAppButton } from "../Brand";
-import { Icon } from "../Icon";
+import { Icon, type IconName } from "../Icon";
+
+const socialIcons: Record<string, IconName> = {
+  Instagram: "instagram",
+  TikTok: "tiktok",
+  YouTube: "youtube",
+};
 
 export function Faq({
   items = homeFaqs,
@@ -22,6 +29,14 @@ export function Faq({
     <section className="faq-section" id="preguntas">
       <div className="container faq-wrap">
         <div className="faq-heading" data-reveal>
+          <Image
+            className="faq-mascot"
+            src="/mascota/mascota-pensando-claro.svg"
+            alt=""
+            width={72}
+            height={72}
+            unoptimized
+          />
           <span className="section-kicker violet">PREGUNTAS FRECUENTES</span>
           <h2>{heading}</h2>
           <p>{text}</p>
@@ -69,6 +84,14 @@ export function FinalCta({
         <span className="cta-brace right" aria-hidden="true">
           {"}"}
         </span>
+        <Image
+          className="cta-mascot"
+          src="/mascota/mascota-celebrando-oscuro.svg"
+          alt=""
+          width={96}
+          height={96}
+          unoptimized
+        />
         <div className="eyebrow light">
           <Icon name="spark" size={16} /> {eyebrow}
         </div>
@@ -95,7 +118,7 @@ export function Footer() {
     <footer className="footer">
       <div className="container footer-grid">
         <div>
-          <Logo />
+          <Logo tone="dark" />
           <p>{siteConfig.tagline}</p>
         </div>
         <nav aria-label="Cursos">
@@ -121,15 +144,21 @@ export function Footer() {
             <a href={`mailto:${siteConfig.contact.email}`}>{siteConfig.contact.email}</a>
           )}
           {socialLinks.map((link) => (
-            <a key={link.label} href={link.href} target="_blank" rel="noopener noreferrer">
+            <a
+              key={link.label}
+              className="social-link"
+              href={link.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {socialIcons[link.label] && <Icon name={socialIcons[link.label]} size={16} />}
               {link.label}
             </a>
           ))}
         </div>
         <div className="online-note">
-          <span className="live-dot" aria-hidden="true" /> Clases 100% online
-          <br />
-          desde Perú
+          <span className="live-dot" aria-hidden="true" />
+          <span className="online-note-text">Clases 100% online desde Perú</span>
         </div>
       </div>
       <div className="container footer-bottom">

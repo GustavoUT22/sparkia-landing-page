@@ -128,7 +128,7 @@ export function Instructor() {
           </div>
         )}
         <div className="instructor-copy">
-          <span className="section-kicker warm">CONOCE AL INSTRUCTOR</span>
+          <span className="section-kicker lime">CONOCE AL INSTRUCTOR</span>
           <h2>Hola, soy {instructor.name}</h2>
           <p>
             Soy desarrollador de software y enseño programación a niños, jóvenes y adultos desde

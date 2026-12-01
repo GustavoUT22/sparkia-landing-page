@@ -53,8 +53,10 @@ export const condiciones: LegalPage = {
     {
       tipo: "lista",
       items: [
-        "Cursos grupales (Scratch para 8 a 12 años, Python para 13 a 17 años): S/150 el curso completo. Es un precio referencial; el precio final se confirma por WhatsApp antes del pago.",
-        "Universitarios: precio y formato por confirmar.",
+        "Cursos grupales (Scratch para 8 a 12 años, Python para 13 a 17 años): S/150 el curso completo de 8 clases. Precio de lanzamiento: S/120 si te inscribes hasta el 31 de diciembre de 2026.",
+        "Pago en 2 cuotas para cursos grupales: S/60 al inscribirte y S/60 antes de la sesión 5.",
+        "Hermanos: 10% de descuento en el curso del segundo hermano.",
+        "Universitarios: precio y formato a coordinar por WhatsApp.",
         "Clase particular: S/35 por hora.",
         "Paquete de clases particulares: S/120 por 4 horas.",
         "Clase demostrativa: gratis.",
@@ -91,8 +93,8 @@ export const condiciones: LegalPage = {
       tipo: "lista",
       ordenada: true,
       items: [
-        "Cada grupo se abre con un mínimo de 4 pagos confirmados.",
-        "Si unos días antes de la fecha de inicio no se llega al mínimo, te avisaremos por WhatsApp y tú eliges: devolución total del monto pagado o cambio de fecha al siguiente grupo disponible.",
+        "Cada grupo se abre con un mínimo de 4 alumnos con pago confirmado (pago completo o primera cuota).",
+        "Si unos días antes de la fecha de inicio no se llega al mínimo, te avisaremos por WhatsApp y tú eliges: devolución del 100% del monto pagado o pasar al grupo de febrero.",
         "La devolución se hace por el mismo medio de pago (Yape o Plin).",
       ],
     },
@@ -108,7 +110,7 @@ export const condiciones: LegalPage = {
         "Antes de la primera clase: devolución total (100%).",
         "Después de la primera clase y antes de la tercera: a elección, devolución proporcional de las clases no dictadas o crédito por el monto restante para otro curso o clases particulares.",
         "Desde la tercera clase en adelante: crédito por las clases no dictadas, por un plazo limitado. No hay devolución en dinero salvo motivo de fuerza mayor (por ejemplo, de salud), que se evalúa caso por caso.",
-        "Cálculo proporcional: S/150 / 8 clases = S/18.75 por clase. Por ejemplo, si el alumno se retira después de 2 clases, se devuelven 6 x S/18.75 = S/112.50.",
+        "Cálculo proporcional sobre el monto pagado: S/150 / 8 clases = S/18.75 por clase (con precio de lanzamiento, S/120 / 8 = S/15 por clase). Por ejemplo, si el alumno pagó S/150 y se retira después de 2 clases, se devuelven 6 x S/18.75 = S/112.50.",
         "Si la academia cancela el curso o no puede dictarlo, se devuelve el 100% de las clases no dictadas.",
       ],
     },

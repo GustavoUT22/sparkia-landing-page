@@ -33,8 +33,9 @@ export const siteConfig = {
 
   social: [
     { label: "Facebook", href: "" },
-    { label: "Instagram", href: "" },
-    { label: "TikTok", href: "" },
+    { label: "Instagram", href: "https://www.instagram.com/sparkia.academy/" },
+    { label: "TikTok", href: "https://www.tiktok.com/@sparkia.academy" },
+    { label: "YouTube", href: "https://www.youtube.com/@SparkiaAcademy" },
   ] satisfies SocialLink[],
 
   instructor: {

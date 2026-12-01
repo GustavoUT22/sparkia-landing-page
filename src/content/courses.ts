@@ -8,7 +8,7 @@ export type Course = {
   page: string;
   quick: { eyebrow: string; title: string; text: string; symbol: string };
   kicker: string;
-  kickerTone: "warm" | "cyan" | "navy";
+  kickerTone: "lime" | "violet" | "navy";
   title: string;
   summary: string;
   details: { icon: IconName; label: string }[];
@@ -26,14 +26,14 @@ export const courses: Course[] = [
     page: "/cursos/kids-scratch-videojuegos",
     quick: { eyebrow: "8–12 años", title: "Kids", text: "Scratch y videojuegos", symbol: "★" },
     kicker: "PROGRAMA KIDS · 8 A 12 AÑOS",
-    kickerTone: "warm",
+    kickerTone: "lime",
     title: "Crea tu primer videojuego con Scratch",
     summary:
       "Tu hijo aprenderá la lógica detrás de un videojuego mientras construye una historia que puede jugar y compartir.",
     details: [
       { icon: "calendar", label: "4 semanas" },
       { icon: "clock", label: "8 sesiones de 1 hora" },
-      { icon: "calendar", label: "Sábado y domingo" },
+      { icon: "calendar", label: "Sáb. y dom. 9:00–10:00" },
     ],
     outcomesTitle: "LO QUE LOGRARÁ TU HIJO",
     outcomes: [
@@ -51,14 +51,14 @@ export const courses: Course[] = [
     page: "/cursos/teens-python-mini-rpg",
     quick: { eyebrow: "13–17 años", title: "Teens", text: "Python y mini-RPG", symbol: "◆" },
     kicker: "PROGRAMA TEENS · 13 A 17 AÑOS",
-    kickerTone: "cyan",
+    kickerTone: "violet",
     title: "Python desde cero: crea tu mini-RPG",
     summary:
       "Tu hijo o hija aprende Python de verdad y lo usa para construir su propio videojuego. Menos teoría suelta, más código con propósito.",
     details: [
       { icon: "calendar", label: "4 semanas" },
       { icon: "clock", label: "8 sesiones de 1 hora" },
-      { icon: "calendar", label: "Sábado y domingo" },
+      { icon: "calendar", label: "Sáb. y dom. 10:30–11:30" },
       { icon: "code", label: "Desde cero" },
     ],
     outcomes: [

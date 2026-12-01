@@ -21,7 +21,7 @@ export type CourseLanding = {
   slug: LandingSlug;
   path: string;
   visual: CourseId;
-  tone: "warm" | "cyan" | "navy" | "violet";
+  tone: "lime" | "violet" | "navy";
   breadcrumb: string;
   courseName: string;
   seo: { title: string; description: string; ogTitle: string; ogEyebrow: string };
@@ -57,7 +57,7 @@ export const landings: CourseLanding[] = [
     slug: "kids-scratch-videojuegos",
     path: "/cursos/kids-scratch-videojuegos",
     visual: "kids",
-    tone: "warm",
+    tone: "lime",
     breadcrumb: "Kids: videojuegos con Scratch",
     courseName: "Crea tu primer videojuego con Scratch",
     seo: {
@@ -74,7 +74,7 @@ export const landings: CourseLanding[] = [
     pills: [
       { icon: "calendar", label: "4 semanas" },
       { icon: "clock", label: "8 sesiones de 1 hora" },
-      { icon: "calendar", label: "Sábados y domingos" },
+      { icon: "calendar", label: "Sáb. y dom. 9:00–10:00" },
       { icon: "group", label: "Máximo 8 alumnos" },
     ],
     intro: {
@@ -128,11 +128,11 @@ export const landings: CourseLanding[] = [
       heading: "Cómo son las clases",
       items: [
         { icon: "message", label: "Modalidad", value: "Online en vivo por Google Meet" },
-        { icon: "calendar", label: "Días", value: "Sábados y domingos durante 4 semanas" },
+        { icon: "calendar", label: "Días", value: "Sábados y domingos de 9:00 a 10:00 (hora de Perú), durante 4 semanas" },
         { icon: "clock", label: "Duración", value: "8 sesiones de 1 hora" },
         { icon: "group", label: "Grupo", value: "Máximo 8 alumnos" },
       ],
-      note: "Si tu hijo falta a una clase, te enviamos un video corto del instructor con la demostración de esa sesión. Los alumnos nunca son grabados. El horario de cada grupo se confirma por WhatsApp.",
+      note: "Primer ciclo: del 9 al 31 de enero de 2027; inscripciones hasta el miércoles 6 de enero. Si el grupo de las 9:00 se llena, abrimos un segundo grupo de 12:00 a 13:00. Si tu hijo falta a una clase, te enviamos un video corto del instructor con la demostración de esa sesión. Los alumnos nunca son grabados.",
     },
     requirements: {
       heading: "Qué necesita tu hijo",
@@ -144,9 +144,12 @@ export const landings: CourseLanding[] = [
       ],
     },
     price: {
-      heading: "Precio referencial",
-      options: [{ label: "Curso completo", amount: 150, detail: "8 clases en vivo · 4 semanas" }],
-      note: "Precio referencial; el precio final y el horario se confirman por WhatsApp antes del pago. El grupo se abre con un mínimo de 4 inscritos con pago confirmado.",
+      heading: "Precio",
+      options: [
+        { label: "Precio de lanzamiento", amount: 120, detail: "Inscripción hasta el 31 de diciembre · 8 clases en vivo" },
+        { label: "Precio regular", amount: 150, detail: "8 clases en vivo · 4 semanas" },
+      ],
+      note: "Precio de lanzamiento: S/120 si te inscribes hasta el 31 de diciembre de 2026 (precio regular S/150). Puedes pagar en 2 cuotas: S/60 al inscribirte y S/60 antes de la sesión 5. Hermanos: 10% de descuento en el segundo. Pago por Yape o Plin. El grupo se abre con un mínimo de 4 inscritos; si no se llega, eliges entre la devolución del 100% o pasar al grupo de febrero.",
     },
     certificate: {
       heading: "Certificado de finalización",
@@ -175,12 +178,12 @@ export const landings: CourseLanding[] = [
       },
       {
         q: "¿Puedo probar antes de pagar?",
-        a: "Sí. Puedes reservar una clase demostrativa gratis por WhatsApp; si el alumno es menor de edad, pedimos que un adulto esté presente.",
+        a: "Sí. Hay clases demostrativas gratis para Kids el sábado 12 y el sábado 19 de diciembre a las 10:00, y el domingo 3 de enero a las 10:00 (hora de Perú). Reserva por WhatsApp; si el alumno es menor de edad, pedimos que un adulto esté presente.",
       },
     ],
     cta: {
       heading: "Reserva una clase demostrativa gratis",
-      text: "Cuéntanos la edad de tu hijo y resolvemos tus dudas sobre horarios, requisitos y fechas del próximo grupo.",
+      text: "Cuéntanos la edad de tu hijo y resolvemos tus dudas. Demos gratis: sábados 12 y 19 de diciembre y domingo 3 de enero, a las 10:00. El grupo de enero empieza el sábado 9.",
       button: "Consultar por el curso Kids",
       whatsappMessage:
         "Hola, quisiera información sobre el curso de videojuegos con Scratch para mi hijo (8 a 12 años) y la clase demostrativa gratis.",
@@ -213,7 +216,7 @@ export const landings: CourseLanding[] = [
     slug: "teens-python-mini-rpg",
     path: "/cursos/teens-python-mini-rpg",
     visual: "teens",
-    tone: "cyan",
+    tone: "violet",
     breadcrumb: "Teens: Python y mini-RPG",
     courseName: "Python desde cero: crea tu mini-RPG",
     seo: {
@@ -230,14 +233,14 @@ export const landings: CourseLanding[] = [
     pills: [
       { icon: "calendar", label: "4 semanas" },
       { icon: "clock", label: "8 sesiones de 1 hora" },
-      { icon: "calendar", label: "Sábados y domingos" },
+      { icon: "calendar", label: "Sáb. y dom. 10:30–11:30" },
       { icon: "code", label: "Desde cero" },
     ],
     intro: {
       heading: "Aprender a programar creando videojuegos, con un lenguaje real",
       paragraphs: [
         "Python es un lenguaje gratuito y muy usado, con una escritura clara que lo hace ideal para empezar. En este curso no se aprende teoría suelta: cada concepto se usa enseguida para darle vida a un juego.",
-        "Primero tu hijo crea una aventura de texto con decisiones, luego un inventario y un combate por turnos, y después pasa a Pygame para tener una ventana, un personaje que se mueve con el teclado y un mapa con paredes. Al final presenta su mini-RPG terminado.",
+        "Primero tu hijo crea una aventura de texto con decisiones, luego un inventario y un combate por turnos, y después un mapa de lugares para explorar y un dragón como jefe final. Todo se programa en el navegador, sin instalar nada. Al final presenta su mini-RPG terminado.",
         "También aprende a usar la inteligencia artificial como apoyo para encontrar errores en su código, con una regla clara: entender la corrección, no copiarla.",
       ],
     },
@@ -254,7 +257,7 @@ export const landings: CourseLanding[] = [
       heading: "Qué aprenderá tu hijo o hija",
       items: [
         "Usar variables, condicionales, bucles, listas y funciones en Python.",
-        "Construir un juego con bucle principal, entrada por teclado y colisiones.",
+        "Construir un juego de consola con bucle principal, decisiones del jugador, azar y combate por turnos.",
         "Organizar un programa en funciones reutilizables.",
         "Presentar y explicar su propio mini-RPG.",
         "Usar la IA como apoyo para encontrar errores, entendiendo la corrección en lugar de copiarla.",
@@ -263,47 +266,50 @@ export const landings: CourseLanding[] = [
     syllabus: {
       heading: "Temario: 8 sesiones, un resultado en cada una",
       sessions: [
-        { title: "Instalación y primeros pasos", result: "Un programa que saluda y pide datos al jugador." },
-        { title: "Condicionales y bucles", result: "Una aventura de texto con decisiones." },
-        { title: "Listas y diccionarios", result: "Inventario y estadísticas del personaje." },
-        { title: "Funciones", result: "Combate por turnos en la consola." },
-        { title: "Pygame: ventana y game loop", result: "Un personaje que se mueve con el teclado." },
+        { title: "Tu héroe en pantalla", result: "Una ficha del héroe que cambia según lo que escribe el jugador." },
+        { title: "Decisiones y el bucle del juego", result: "Un juego que se repite: elegir clase, explorar y sobrevivir." },
+        { title: "Mochila y ficha", result: "Inventario, pociones y estadísticas del personaje." },
+        { title: "Funciones y combate", result: "Combate por turnos contra monstruos al azar." },
+        { title: "El mapa del mundo", result: "Un mapa de lugares conectados por el que se camina." },
         {
-          title: "Mapa, colisiones y depuración con IA",
-          result: "Un mapa con paredes y un error encontrado y explicado por el alumno.",
+          title: "Objetos, llaves y depuración con IA",
+          result: "Objetos, una puerta con llave y errores encontrados y explicados por el alumno.",
         },
-        { title: "NPC, objetos y llaves", result: "Diálogos, objetos para recoger y una puerta que se abre." },
+        { title: "El dragón: jefe final", result: "Un mini-RPG completo, con victoria y derrota." },
         { title: "Proyecto final", result: "Presentación del mini-RPG terminado." },
       ],
     },
     project: {
       heading: "Proyecto final: su propio mini-RPG",
       text: "Un videojuego de rol pequeño pero completo, hecho por tu hijo o hija, que puede seguir ampliando después del curso.",
-      items: ["Mapa y personaje", "Al menos un NPC con diálogo", "Objetos e inventario", "Una condición de victoria"],
+      items: ["Héroe con nombre y clase", "Mapa de 6 lugares", "Inventario y combate por turnos", "Un dragón como jefe final"],
     },
     format: {
       heading: "Cómo son las clases",
       items: [
         { icon: "message", label: "Modalidad", value: "Online en vivo por Google Meet" },
-        { icon: "calendar", label: "Días", value: "Sábados y domingos durante 4 semanas" },
+        { icon: "calendar", label: "Días", value: "Sábados y domingos de 10:30 a 11:30 (hora de Perú), durante 4 semanas" },
         { icon: "clock", label: "Duración", value: "8 sesiones de 1 hora" },
         { icon: "group", label: "Grupo", value: "Máximo 8 alumnos" },
       ],
-      note: "Antes del curso enviamos una guía de instalación. Si el alumno falta, le enviamos al padre o tutor un video corto de repaso grabado por el instructor. Los alumnos nunca son grabados. El horario se confirma por WhatsApp.",
+      note: "Primer ciclo: del 9 al 31 de enero de 2027; inscripciones hasta el miércoles 6 de enero. Antes del curso enviamos una guía para entrar a Programiz. Si el alumno falta, le enviamos al padre o tutor un video corto de repaso grabado por el instructor. Los alumnos nunca son grabados.",
     },
     requirements: {
       heading: "Qué necesita",
       items: [
-        "Una computadora con Windows, Mac o Linux en la que se puedan instalar programas.",
+        "Una computadora con un navegador actualizado (Chrome, Edge o Firefox).",
         "Internet estable.",
-        "Herramientas gratuitas: Python, Thonny (un editor sencillo para principiantes) y Pygame.",
+        "No se instala nada: programamos en el navegador con Programiz, un editor de Python gratuito y sin cuenta.",
         "Para el bloque de IA: autorización del padre o tutor; si no, el instructor lo muestra compartiendo su pantalla.",
       ],
     },
     price: {
-      heading: "Precio referencial",
-      options: [{ label: "Curso completo", amount: 150, detail: "8 clases en vivo · 4 semanas" }],
-      note: "Precio referencial; el precio final y el horario se confirman por WhatsApp antes del pago. El grupo se abre con un mínimo de 4 inscritos con pago confirmado.",
+      heading: "Precio",
+      options: [
+        { label: "Precio de lanzamiento", amount: 120, detail: "Inscripción hasta el 31 de diciembre · 8 clases en vivo" },
+        { label: "Precio regular", amount: 150, detail: "8 clases en vivo · 4 semanas" },
+      ],
+      note: "Precio de lanzamiento: S/120 si te inscribes hasta el 31 de diciembre de 2026 (precio regular S/150). Puedes pagar en 2 cuotas: S/60 al inscribirte y S/60 antes de la sesión 5. Hermanos: 10% de descuento en el segundo. Pago por Yape o Plin. El grupo se abre con un mínimo de 4 inscritos; si no se llega, eliges entre la devolución del 100% o pasar al grupo de febrero.",
     },
     certificate: {
       heading: "Certificado de finalización",
@@ -319,8 +325,8 @@ export const landings: CourseLanding[] = [
         a: "Porque es un lenguaje real, gratuito y de escritura clara. Lo que aprende (variables, condiciones, bucles, funciones) le sirve después para cualquier otro lenguaje.",
       },
       {
-        q: "¿Qué pasa si la instalación falla en nuestra computadora?",
-        a: "Antes del curso enviamos una guía de instalación paso a paso y te ayudamos por WhatsApp. La computadora debe permitir instalar programas.",
+        q: "¿Qué pasa si Programiz no abre en nuestra computadora?",
+        a: "Antes del curso enviamos una guía breve para entrar a Programiz y te ayudamos por WhatsApp. No se instala nada; solo hace falta un navegador actualizado.",
       },
       {
         q: "¿Mi hijo va a usar chats de inteligencia artificial?",
@@ -332,12 +338,12 @@ export const landings: CourseLanding[] = [
       },
       {
         q: "¿Hay una clase de prueba?",
-        a: "Sí. Puedes reservar una clase demostrativa gratis por WhatsApp para que tu hijo o hija vea si le engancha antes de inscribirse.",
+        a: "Sí. Hay clases demostrativas gratis para Teens el sábado 12 y el sábado 19 de diciembre a las 11:30, y el domingo 3 de enero a las 11:00 (hora de Perú). Reserva por WhatsApp para que tu hijo o hija vea si le engancha antes de inscribirse.",
       },
     ],
     cta: {
       heading: "Agenda una clase demostrativa gratis",
-      text: "Escríbenos y te contamos fechas del próximo grupo, horario y requisitos de la computadora.",
+      text: "Demos gratis: sábados 12 y 19 de diciembre a las 11:30 y domingo 3 de enero a las 11:00. El grupo de enero empieza el sábado 9. Escríbenos y te contamos los requisitos de la computadora.",
       button: "Consultar por el curso Teens",
       whatsappMessage:
         "Hola, quisiera información sobre el curso de Python y videojuegos (mini-RPG) para mi hijo o hija de 13 a 17 años.",
@@ -363,7 +369,7 @@ export const landings: CourseLanding[] = [
       educationalLevel: "Principiante",
       audience: "Adolescentes de 13 a 17 años",
       workload: "PT8H",
-      teaches: ["Python", "Pygame", "Programación de videojuegos"],
+      teaches: ["Python", "Programación de videojuegos"],
     },
   },
   {
@@ -388,7 +394,7 @@ export const landings: CourseLanding[] = [
       { icon: "code", label: "Pseudocódigo y Python" },
       { icon: "target", label: "Práctica tipo examen" },
       { icon: "group", label: "Máximo 8 alumnos" },
-      { icon: "calendar", label: "Formato por confirmar" },
+      { icon: "calendar", label: "Noches entre semana, a coordinar" },
     ],
     intro: {
       heading: "Entiende la lógica y el lenguaje deja de ser el problema",
@@ -442,7 +448,7 @@ export const landings: CourseLanding[] = [
       heading: "Formato propuesto",
       items: [
         { icon: "message", label: "Modalidad", value: "Online en vivo por Google Meet" },
-        { icon: "calendar", label: "Días", value: "Fines de semana; consulta horarios por WhatsApp" },
+        { icon: "calendar", label: "Días", value: "1 o 2 noches entre semana (20:30 a 21:30, hora de Perú), a coordinar por WhatsApp" },
         { icon: "clock", label: "Duración", value: "8 sesiones de 1 hora (propuesta)" },
         { icon: "group", label: "Grupo", value: "Máximo 8 alumnos" },
       ],
@@ -453,7 +459,7 @@ export const landings: CourseLanding[] = [
       items: [
         "Computadora con Windows, Mac o Linux e internet.",
         "PSeInt instalado (gratuito); te enviamos una guía breve.",
-        "Para Python basta el navegador; si prefieres, puedes instalarlo con Thonny.",
+        "Para Python basta el navegador: usamos Programiz, sin instalar nada.",
         "No necesitas experiencia previa más allá del manejo básico de la computadora.",
       ],
     },
@@ -478,7 +484,7 @@ export const landings: CourseLanding[] = [
       },
       {
         q: "¿Cuándo empieza el curso?",
-        a: "El formato está por confirmar y buscamos abrirlo unas semanas antes de parciales o finales. Escríbenos por WhatsApp para consultar horarios.",
+        a: "Por ahora no hay un grupo con fecha fija. Si te interesa, coordinamos por WhatsApp 1 o 2 noches entre semana, de 20:30 a 21:30 (hora de Perú), según la disponibilidad.",
       },
       {
         q: "¿Y si necesito ayuda antes de que abra un grupo?",
@@ -535,7 +541,7 @@ export const landings: CourseLanding[] = [
       "En dos sesiones en vivo, tu hijo le enseña a la computadora a reconocer gestos de su mano y usa esa IA para mover a un personaje en su propio juego. Una introducción práctica y segura, sin cuentas ni chats.",
     pills: [
       { icon: "clock", label: "2 sesiones de 1 hora" },
-      { icon: "calendar", label: "Sábado y domingo" },
+      { icon: "calendar", label: "Próximamente: feb. o mar. 2027" },
       { icon: "group", label: "Máximo 8 alumnos" },
       { icon: "spark", label: "Sin cuentas para el niño" },
     ],
@@ -581,7 +587,7 @@ export const landings: CourseLanding[] = [
       heading: "Cómo es el taller",
       items: [
         { icon: "message", label: "Modalidad", value: "Online en vivo por Google Meet" },
-        { icon: "calendar", label: "Días", value: "Sábado y domingo; fechas en vacaciones por confirmar" },
+        { icon: "calendar", label: "Días", value: "Próximamente: previsto para febrero o marzo de 2027" },
         { icon: "clock", label: "Duración", value: "2 sesiones de 1 hora" },
         { icon: "group", label: "Grupo", value: "Máximo 8 alumnos" },
       ],
@@ -600,7 +606,7 @@ export const landings: CourseLanding[] = [
       heading: "Precio",
       options: [],
       fallback: "Consulta precio y fechas por WhatsApp",
-      note: "El precio y las fechas del taller están por confirmar.",
+      note: "Próximamente: el taller está previsto para febrero o marzo de 2027. El precio y las fechas exactas se anunciarán por WhatsApp.",
     },
     certificate: {
       heading: "Certificado",
@@ -630,7 +636,7 @@ export const landings: CourseLanding[] = [
     ],
     cta: {
       heading: "Consulta fechas del taller",
-      text: "Escríbenos para saber cuándo se abre el próximo taller y qué necesita la computadora de tu hijo.",
+      text: "El taller está previsto para febrero o marzo de 2027. Escríbenos y te avisamos cuando se abran las fechas.",
       button: "Consultar por el taller",
       whatsappMessage:
         "Hola, quisiera información sobre el taller de videojuegos con inteligencia artificial para niños de 8 a 12 años (fechas y precio).",
@@ -719,7 +725,7 @@ export const landings: CourseLanding[] = [
       heading: "Cómo funcionan",
       items: [
         { icon: "message", label: "Modalidad", value: "Online en vivo por Google Meet" },
-        { icon: "calendar", label: "Horario", value: "Día y hora a coordinar por WhatsApp" },
+        { icon: "calendar", label: "Horario", value: "Noches entre semana (20:30 a 21:30, hora de Perú), a coordinar por WhatsApp" },
         { icon: "clock", label: "Duración", value: "Clases de 1 hora" },
         { icon: "code", label: "Atención", value: "Individual" },
       ],

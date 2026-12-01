@@ -34,9 +34,9 @@ export function HeroIllustration() {
           <div className="score">VIDAS ♥ ♥ ♥</div>
         </div>
         <div className="code-stack">
-          <span className="block yellow">al presionar bandera</span>
+          <span className="block lime">al presionar bandera</span>
           <span className="block violet">mover 10 pasos</span>
-          <span className="block cyan">sumar 1 punto</span>
+          <span className="block indigo">sumar 1 punto</span>
         </div>
       </div>
       <div className="cursor-card" aria-hidden="true">

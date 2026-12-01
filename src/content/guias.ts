@@ -58,7 +58,7 @@ export const guias: Guia[] = [
         tipo: "lista",
         items: [
           "Para niños de 8 a 12 años, Scratch es una opción natural. Se programa uniendo bloques de colores, no hay que escribir código y el resultado se ve al instante. Permite crear juegos con personajes, puntaje, vidas y varios niveles.",
-          "Para adolescentes de 13 a 17 años, Python es un buen siguiente paso. Es un lenguaje real, de escritura clara, y con la librería Pygame se pueden crear juegos en 2D con ventana, teclado y colisiones.",
+          "Para adolescentes de 13 a 17 años, Python es un buen siguiente paso. Es un lenguaje real, de escritura clara, y con él se pueden crear juegos de consola con decisiones, inventario y combate, directamente en el navegador.",
           "Si tu hijo adolescente nunca programó, también puede empezar directamente con Python. Al principio avanzará más lento que en Scratch, pero aprenderá a escribir código de verdad desde el primer día.",
         ],
       },
@@ -276,7 +276,7 @@ export const guias: Guia[] = [
         items: [
           "Se escribe código real, con palabras y símbolos que hay que escribir con precisión.",
           "Los errores de escritura son parte del aprendizaje y enseñan a leer mensajes de error.",
-          "Con librerías como Pygame se pueden crear videojuegos en 2D.",
+          "Se pueden crear videojuegos de texto, con decisiones, inventario y combate.",
           "Requiere instalar programas o usar un editor en el navegador.",
         ],
       },
@@ -432,7 +432,7 @@ export const guias: Guia[] = [
     ],
     cta: {
       heading: "Vacaciones útiles desde casa",
-      text: "Nuestros cursos son online, en vivo, los fines de semana y con un videojuego propio como proyecto final. Consulta las fechas de los próximos grupos.",
+      text: "Nuestros cursos son online, en vivo, los fines de semana y con un videojuego propio como proyecto final. El primer grupo va del 9 al 31 de enero de 2027.",
       links: [
         { href: "/cursos/kids-scratch-videojuegos", label: "Curso de videojuegos con Scratch (8 a 12 años)" },
         { href: "/cursos/taller-ia-videojuegos-kids", label: "Taller de videojuegos con inteligencia artificial" },
