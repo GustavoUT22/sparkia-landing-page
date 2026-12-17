@@ -59,7 +59,7 @@ export const prices: {
     icon: "group",
     title: "Curso grupal",
     amount: 150,
-    detail: "S/120 de lanzamiento hasta el 31 de diciembre · 8 clases · Máximo 8 alumnos",
+    detail: "S/120 de lanzamiento hasta el 6 de enero · 8 clases · Máximo 8 alumnos",
     featured: false,
   },
 ];
@@ -83,11 +83,15 @@ export const faqs = [
   },
   {
     q: "¿Cómo se realiza el pago?",
-    a: "Coordinamos la inscripción y el pago directamente con el padre, madre o tutor por WhatsApp, por Yape o Plin. Puedes pagar el curso grupal en 2 cuotas: S/60 al inscribirte y S/60 antes de la sesión 5. No solicitamos pagos desde esta web.",
+    a: "Coordinamos la inscripción y el pago directamente con el padre, madre o tutor por WhatsApp, por Yape o Plin. Puedes pagar el curso grupal en 2 cuotas: S/120 = 2 x S/60 o S/150 = 2 x S/75, la segunda antes de la sesión 5. No solicitamos pagos desde esta web.",
   },
   {
     q: "¿Cuándo empiezan los cursos grupales?",
     a: "El primer ciclo va del 9 al 31 de enero de 2027, con clases los sábados y domingos (hora de Perú): Kids de 9:00 a 10:00 y Teens de 10:30 a 11:30. Las inscripciones cierran el miércoles 6 de enero. Cada grupo se abre con un mínimo de 4 inscritos; si no se llega, eliges entre la devolución del 100% o pasar al grupo de febrero.",
+  },
+  {
+    q: "¿Y si a mi hijo no le gusta?",
+    a: "Si después de la primera clase a tu hijo no le gusta, te devolvemos el 100 %. Solo escríbenos por WhatsApp antes de la segunda clase.",
   },
   {
     q: "¿Necesita experiencia previa?",

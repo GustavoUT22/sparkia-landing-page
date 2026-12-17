@@ -26,7 +26,7 @@ export const siteConfig = {
   googleSiteVerification: resolveGoogleVerification(),
 
   contact: {
-    whatsappNumber: "51989313055",
+    whatsappNumber: "51966488816",
     whatsappMessage: "Hola, quisiera reservar una clase demostrativa gratis.",
     email: "contacto@example.com",
   },

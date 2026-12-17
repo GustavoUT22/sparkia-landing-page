@@ -72,7 +72,7 @@ export const landings: CourseLanding[] = [
     lead:
       "Un curso de videojuegos para niños, online y en vivo, en el que tu hijo pasa de jugar a crear su propio juego con personajes, puntaje y vidas, acompañado en un grupo de máximo 8 alumnos.",
     pills: [
-      { icon: "calendar", label: "4 semanas" },
+      { icon: "message", label: "Incluye una clase de IA" },
       { icon: "clock", label: "8 sesiones de 1 hora" },
       { icon: "calendar", label: "Sáb. y dom. 9:00–10:00" },
       { icon: "group", label: "Máximo 8 alumnos" },
@@ -101,6 +101,7 @@ export const landings: CourseLanding[] = [
         "Usar eventos, bucles y condicionales para la lógica del juego.",
         "Usar variables para llevar el puntaje y las vidas.",
         "Presentar y explicar con sus palabras el juego que construyó.",
+        "Probar la IA de forma segura: en una clase, controlar su juego con gestos usando Teachable Machine, sin cuentas.",
       ],
     },
     syllabus: {
@@ -114,7 +115,7 @@ export const landings: CourseLanding[] = [
         { title: "Mensajes y escenas", result: "Pantallas de inicio y de fin." },
         {
           title: "Sonido, diseño e IA",
-          result: "Juego pulido y un personaje que reacciona a un gesto, de forma opcional.",
+          result: "Juego pulido y controlado con gestos gracias a la IA (Teachable Machine, sin cuentas).",
         },
         { title: "Feria de juegos", result: "Presentación del juego a madres, padres y tutores." },
       ],
@@ -146,10 +147,10 @@ export const landings: CourseLanding[] = [
     price: {
       heading: "Precio",
       options: [
-        { label: "Precio de lanzamiento", amount: 120, detail: "Inscripción hasta el 31 de diciembre · 8 clases en vivo" },
+        { label: "Precio de lanzamiento", amount: 120, detail: "Inscripción hasta el 6 de enero · 8 clases en vivo" },
         { label: "Precio regular", amount: 150, detail: "8 clases en vivo · 4 semanas" },
       ],
-      note: "Precio de lanzamiento: S/120 si te inscribes hasta el 31 de diciembre de 2026 (precio regular S/150). Puedes pagar en 2 cuotas: S/60 al inscribirte y S/60 antes de la sesión 5. Hermanos: 10% de descuento en el segundo. Pago por Yape o Plin. El grupo se abre con un mínimo de 4 inscritos; si no se llega, eliges entre la devolución del 100% o pasar al grupo de febrero.",
+      note: "Precio de lanzamiento: S/120 si te inscribes hasta el 6 de enero de 2027 (precio regular S/150). Puedes pagar en 2 cuotas: S/60 + S/60 con el precio de lanzamiento, o S/75 + S/75 con el precio regular; la segunda cuota va antes de la sesión 5. Hermanos: 10% de descuento en el segundo. Pago por Yape o Plin. El grupo se abre con un mínimo de 4 inscritos; si no se llega, eliges entre la devolución del 100% o pasar al grupo de febrero.",
     },
     certificate: {
       heading: "Certificado de finalización",
@@ -178,12 +179,16 @@ export const landings: CourseLanding[] = [
       },
       {
         q: "¿Puedo probar antes de pagar?",
-        a: "Sí. Hay clases demostrativas gratis para Kids el sábado 12 y el sábado 19 de diciembre a las 10:00, y el domingo 3 de enero a las 10:00 (hora de Perú). Reserva por WhatsApp; si el alumno es menor de edad, pedimos que un adulto esté presente.",
+        a: "Sí. Hay clases demostrativas gratis para Kids el domingo 27 de diciembre a las 10:00 (hora de Perú). Reserva por el formulario o por WhatsApp; si el alumno es menor de edad, pedimos que un adulto esté presente.",
+      },
+      {
+        q: "¿Y si a mi hijo no le gusta?",
+        a: "Si después de la primera clase a tu hijo no le gusta, te devolvemos el 100 %. Solo escríbenos por WhatsApp antes de la segunda clase.",
       },
     ],
     cta: {
       heading: "Reserva una clase demostrativa gratis",
-      text: "Cuéntanos la edad de tu hijo y resolvemos tus dudas. Demos gratis: sábados 12 y 19 de diciembre y domingo 3 de enero, a las 10:00. El grupo de enero empieza el sábado 9.",
+      text: "Cuéntanos la edad de tu hijo y resolvemos tus dudas. Demo gratis: domingo 27 de diciembre, a las 10:00. El grupo de enero empieza el sábado 9.",
       button: "Consultar por el curso Kids",
       whatsappMessage:
         "Hola, quisiera información sobre el curso de videojuegos con Scratch para mi hijo (8 a 12 años) y la clase demostrativa gratis.",
@@ -306,10 +311,10 @@ export const landings: CourseLanding[] = [
     price: {
       heading: "Precio",
       options: [
-        { label: "Precio de lanzamiento", amount: 120, detail: "Inscripción hasta el 31 de diciembre · 8 clases en vivo" },
+        { label: "Precio de lanzamiento", amount: 120, detail: "Inscripción hasta el 6 de enero · 8 clases en vivo" },
         { label: "Precio regular", amount: 150, detail: "8 clases en vivo · 4 semanas" },
       ],
-      note: "Precio de lanzamiento: S/120 si te inscribes hasta el 31 de diciembre de 2026 (precio regular S/150). Puedes pagar en 2 cuotas: S/60 al inscribirte y S/60 antes de la sesión 5. Hermanos: 10% de descuento en el segundo. Pago por Yape o Plin. El grupo se abre con un mínimo de 4 inscritos; si no se llega, eliges entre la devolución del 100% o pasar al grupo de febrero.",
+      note: "Precio de lanzamiento: S/120 si te inscribes hasta el 6 de enero de 2027 (precio regular S/150). Puedes pagar en 2 cuotas: S/60 + S/60 con el precio de lanzamiento, o S/75 + S/75 con el precio regular; la segunda cuota va antes de la sesión 5. Hermanos: 10% de descuento en el segundo. Pago por Yape o Plin. El grupo se abre con un mínimo de 4 inscritos; si no se llega, eliges entre la devolución del 100% o pasar al grupo de febrero.",
     },
     certificate: {
       heading: "Certificado de finalización",
@@ -338,12 +343,16 @@ export const landings: CourseLanding[] = [
       },
       {
         q: "¿Hay una clase de prueba?",
-        a: "Sí. Hay clases demostrativas gratis para Teens el sábado 12 y el sábado 19 de diciembre a las 11:30, y el domingo 3 de enero a las 11:00 (hora de Perú). Reserva por WhatsApp para que tu hijo o hija vea si le engancha antes de inscribirse.",
+        a: "Sí. Hay clases demostrativas gratis para Teens el domingo 27 de diciembre a las 11:30 (hora de Perú). Reserva por el formulario o por WhatsApp para que tu hijo o hija vea si le engancha antes de inscribirse.",
+      },
+      {
+        q: "¿Y si a mi hijo no le gusta?",
+        a: "Si después de la primera clase a tu hijo no le gusta, te devolvemos el 100 %. Solo escríbenos por WhatsApp antes de la segunda clase.",
       },
     ],
     cta: {
       heading: "Agenda una clase demostrativa gratis",
-      text: "Demos gratis: sábados 12 y 19 de diciembre a las 11:30 y domingo 3 de enero a las 11:00. El grupo de enero empieza el sábado 9. Escríbenos y te contamos los requisitos de la computadora.",
+      text: "Demo gratis: domingo 27 de diciembre a las 11:30. El grupo de enero empieza el sábado 9. Escríbenos y te contamos los requisitos de la computadora.",
       button: "Consultar por el curso Teens",
       whatsappMessage:
         "Hola, quisiera información sobre el curso de Python y videojuegos (mini-RPG) para mi hijo o hija de 13 a 17 años.",
