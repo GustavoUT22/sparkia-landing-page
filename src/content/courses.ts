@@ -6,7 +6,7 @@ export type Course = {
   id: CourseId;
   anchor: string;
   page: string;
-  quick: { eyebrow: string; title: string; text: string; symbol: string };
+  quick: { eyebrow: string; title: string; text: string };
   kicker: string;
   kickerTone: "lime" | "violet" | "navy";
   title: string;
@@ -24,7 +24,7 @@ export const courses: Course[] = [
     id: "kids",
     anchor: "kids",
     page: "/cursos/kids-scratch-videojuegos",
-    quick: { eyebrow: "8–12 años", title: "Kids", text: "Scratch y videojuegos", symbol: "★" },
+    quick: { eyebrow: "8–12 años", title: "Kids", text: "Scratch y videojuegos" },
     kicker: "PROGRAMA KIDS · 8 A 12 AÑOS",
     kickerTone: "lime",
     title: "Crea tu primer videojuego con Scratch",
@@ -49,7 +49,7 @@ export const courses: Course[] = [
     id: "teens",
     anchor: "teens",
     page: "/cursos/teens-python-mini-rpg",
-    quick: { eyebrow: "13–17 años", title: "Teens", text: "Python y mini-RPG", symbol: "◆" },
+    quick: { eyebrow: "13–17 años", title: "Teens", text: "Python y mini-RPG" },
     kicker: "PROGRAMA TEENS · 13 A 17 AÑOS",
     kickerTone: "violet",
     title: "Python desde cero: crea tu mini-RPG",
@@ -79,7 +79,6 @@ export const courses: Course[] = [
       eyebrow: "Universitarios",
       title: "Universitarios",
       text: "Lógica y algoritmos",
-      symbol: "{ }",
     },
     kicker: "PARA UNIVERSITARIOS",
     kickerTone: "navy",

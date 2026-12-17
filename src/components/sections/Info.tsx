@@ -4,6 +4,7 @@ import { getWhatsAppUrl, siteConfig } from "@/config/site";
 import { methodSteps, prices, safetyRules } from "@/content/home";
 
 import { Icon } from "../Icon";
+import { FamilyScene, MethodScene } from "../illustrations/Scenes";
 
 export function Method() {
   return (
@@ -13,6 +14,9 @@ export function Method() {
           <span className="section-kicker violet">CÓMO ENSEÑAMOS</span>
           <h2>Aprender haciendo, con acompañamiento real</h2>
           <p>Cada clase tiene una meta clara y tiempo para practicar con el instructor.</p>
+        </div>
+        <div className="method-art" data-reveal>
+          <MethodScene />
         </div>
         <div className="steps-grid">
           {methodSteps.map((step) => (
@@ -44,6 +48,9 @@ export function Safety() {
           <span className="section-kicker lavender">PARA MADRES, PADRES Y TUTORES</span>
           <h2>La confianza también se enseña</h2>
           <p>Reglas simples y transparentes para cuidar a los alumnos y su proceso de aprendizaje.</p>
+          <div className="safety-art">
+            <FamilyScene />
+          </div>
         </div>
         <ul className="safety-list">
           {safetyRules.map((rule) => (

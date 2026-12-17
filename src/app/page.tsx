@@ -2,6 +2,7 @@ import { Header } from "@/components/Header";
 import { JsonLd, JsonLdScript } from "@/components/JsonLd";
 import { RevealObserver } from "@/components/RevealObserver";
 import { Faq, FinalCta, Footer } from "@/components/sections/Closing";
+import { Benefits } from "@/components/sections/Benefits";
 import { Courses, QuickPrograms } from "@/components/sections/Courses";
 import { Hero } from "@/components/sections/Hero";
 import { Method, Pricing, Safety } from "@/components/sections/Info";
@@ -27,6 +28,7 @@ export default function HomePage() {
       <main id="contenido" tabIndex={-1}>
         <Hero />
         <QuickPrograms />
+        <Benefits />
         <Courses />
         <Method />
         <Safety />

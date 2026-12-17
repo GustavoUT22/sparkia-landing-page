@@ -1,116 +1,43 @@
 import type { CourseId } from "@/content/courses";
 
+import { KidPeek, HeroScene, ProgramAvatar, TeenPeek } from "./illustrations/Scenes";
+import { PythonBattle, StarGameEditor } from "./illustrations/Mockups";
+
 export function HeroIllustration() {
   return (
-    <div className="hero-art" role="img" aria-label="Ilustración de una pantalla creando un videojuego">
-      <div className="float-code code-a" aria-hidden="true">
-        &lt;/&gt;
-      </div>
-      <div className="float-code code-b" aria-hidden="true">
-        {"{ }"}
-      </div>
-      <div className="art-window" aria-hidden="true">
-        <div className="window-top">
-          <i />
-          <i />
-          <i />
-          <span>mi-primer-juego</span>
-        </div>
-        <div className="game-canvas">
-          <div className="cloud cloud-one" />
-          <div className="cloud cloud-two" />
-          <div className="pixel-star">+</div>
-          <div className="pixel-character">
-            <span className="eye left" />
-            <span className="eye right" />
-          </div>
-          <div className="ground">
-            <i />
-            <i />
-            <i />
-            <i />
-            <i />
-          </div>
-          <div className="score">VIDAS ♥ ♥ ♥</div>
-        </div>
-        <div className="code-stack">
-          <span className="block lime">al presionar bandera</span>
-          <span className="block violet">mover 10 pasos</span>
-          <span className="block indigo">sumar 1 punto</span>
-        </div>
-      </div>
-      <div className="cursor-card" aria-hidden="true">
-        <span className="cursor">↖</span>
-        <b>¡Funciona!</b>
-      </div>
+    <div className="hero-scene-wrap">
+      <HeroScene />
     </div>
   );
 }
 
-export function ProgramArt({ type, symbol }: { type: CourseId; symbol: string }) {
+export function ProgramArt({ type }: { type: CourseId }) {
   return (
     <div className={`program-art ${type}`} aria-hidden="true">
-      <span className="program-symbol">{symbol}</span>
-      <span className="program-pixel p1" />
-      <span className="program-pixel p2" />
-      <span className="program-pixel p3" />
+      <ProgramAvatar type={type} />
     </div>
   );
 }
 
 function KidsVisual() {
   return (
-    <div className="course-visual kids-visual" data-reveal aria-hidden="true">
+    <div className="course-visual kids-visual" data-reveal>
       <span className="visual-label">PROYECTO FINAL</span>
-      <div className="scratch-card">
-        <div className="scratch-screen">
-          <span className="sun" />
-          <span className="scratch-cat">
-            ▲<b>•ᴗ•</b>▲
-          </span>
-          <span className="coin">★</span>
-          <span className="coin second">★</span>
-          <span className="lives">♥ ♥ ♥</span>
-        </div>
-        <div className="scratch-blocks">
-          <i>al iniciar</i>
-          <i>si toca moneda</i>
-          <i>sumar punto</i>
-        </div>
+      <div className="mockup-frame">
+        <StarGameEditor />
       </div>
-      <span className="doodle d1">✦</span>
-      <span className="doodle d2">{"{ }"}</span>
+      <KidPeek />
     </div>
   );
 }
 
 function TeensVisual() {
   return (
-    <div className="course-visual teens-visual" data-reveal aria-hidden="true">
-      <div className="rpg-window">
-        <div className="rpg-bar">
-          <span>mini_rpg.py</span>
-          <span>— □ ×</span>
-        </div>
-        <div className="rpg-code">
-          <p>
-            <b>player</b> = <i>&quot;Luna&quot;</i>
-          </p>
-          <p>
-            <em>if</em> key_found:
-          </p>
-          <p className="indent">open_castle()</p>
-        </div>
-        <div className="rpg-map">
-          <span className="pixel-hero">♟</span>
-          <span className="pixel-key">◆</span>
-          <span className="pixel-tree t1">♠</span>
-          <span className="pixel-tree t2">♠</span>
-          <span className="pixel-tree t3">♠</span>
-        </div>
+    <div className="course-visual teens-visual" data-reveal>
+      <div className="mockup-frame">
+        <PythonBattle />
       </div>
-      <span className="game-chip">PY</span>
-      <span className="crosshair">+</span>
+      <TeenPeek />
     </div>
   );
 }

@@ -25,7 +25,7 @@ export function QuickPrograms() {
               Conoce el programa <Icon name="arrow" size={17} />
             </span>
           </div>
-          <ProgramArt type={course.id} symbol={course.quick.symbol} />
+          <ProgramArt type={course.id} />
         </Link>
       ))}
     </section>

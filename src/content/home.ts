@@ -1,4 +1,5 @@
 import type { IconName } from "@/components/Icon";
+import type { BenefitArtName } from "@/components/illustrations/BenefitArt";
 
 export const methodSteps: { icon: IconName; number: string; title: string; text: string }[] = [
   {
@@ -96,5 +97,53 @@ export const faqs = [
   {
     q: "¿Necesita experiencia previa?",
     a: "No. Los cursos de inicio están pensados para aprender desde cero, con retos adecuados para cada edad.",
+  },
+];
+
+export const benefits: { art: BenefitArtName; title: string; text: string }[] = [
+  {
+    art: "live",
+    title: "Clases en vivo por Google Meet",
+    text: "El instructor explica en vivo y acompaña a cada alumno mientras desarrolla su propio proyecto.",
+  },
+  {
+    art: "group",
+    title: "Máximo 8 alumnos por grupo",
+    text: "Grupos pequeños para escuchar, preguntar y recibir ayuda.",
+  },
+  {
+    art: "weekend",
+    title: "Los fines de semana",
+    text: "Sábados y domingos, desde casa y sin traslados.",
+  },
+  {
+    art: "project",
+    title: "Crea su propio juego",
+    text: "Kids termina con un videojuego en Scratch; Teens, con un mini-RPG en Python.",
+  },
+  {
+    art: "ai",
+    title: "Kids incluye una clase de IA",
+    text: "Controla su juego con gestos usando Teachable Machine, sin cuentas.",
+  },
+  {
+    art: "whatsapp",
+    title: "Avances por WhatsApp",
+    text: "La inscripción, los avisos y los reportes de avance van al padre, madre o tutor.",
+  },
+  {
+    art: "demo",
+    title: "Clase demostrativa gratis",
+    text: "Conoce al instructor y la forma de trabajo antes de inscribirte, sin compromiso.",
+  },
+  {
+    art: "refund",
+    title: "Si no le gusta, te devolvemos el 100 %",
+    text: "Si después de la primera clase a tu hijo no le gusta, te devolvemos el 100 %. Solo escríbenos por WhatsApp antes de la segunda clase.",
+  },
+  {
+    art: "installments",
+    title: "Pago en 2 cuotas",
+    text: "Paga el curso grupal en 2 cuotas por Yape o Plin; la segunda, antes de la sesión 5.",
   },
 ];
