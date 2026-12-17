@@ -28,7 +28,7 @@ export const siteConfig = {
   contact: {
     whatsappNumber: "51966488816",
     whatsappMessage: "Hola, quisiera reservar una clase demostrativa gratis.",
-    email: "contacto@example.com",
+    email: "talleres.codigo@gmail.com",
   },
 
   social: [

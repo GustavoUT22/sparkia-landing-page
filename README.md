@@ -56,7 +56,7 @@ Todas son estáticas (se generan al compilar) y tienen su propia imagen para com
 
 | Dato | Dónde | Valor actual |
 |---|---|---|
-| Correo de contacto | `siteConfig.contact.email` | `contacto@example.com` (no se muestra mientras sea de ejemplo) |
+| Correo de contacto | `siteConfig.contact.email` | `talleres.codigo@gmail.com` |
 | Redes sociales | `siteConfig.social` | Vacías (no se muestran) |
 | Foto del instructor | Archivo en `public/` y ruta en `siteConfig.instructor.photo` | Se muestran las iniciales |
 | Formato y precio del curso universitario | `src/content/landings.ts` | Propuesta, "consulta horarios por WhatsApp" |
