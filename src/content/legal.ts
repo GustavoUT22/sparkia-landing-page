@@ -321,7 +321,8 @@ export const privacidad: LegalPage = {
       tipo: "lista",
       ordenada: true,
       items: [
-        "En Google Drive y Google Sheets (cuenta de Google de la academia, con contraseña segura y verificación en dos pasos), y en WhatsApp Business para la comunicación.",
+        "En Google Drive, Google Sheets y Google Firebase (cuentas de Google de la academia y del responsable, con contraseña segura y verificación en dos pasos), y en WhatsApp Business para la comunicación.",
+        "En esta web usamos Google Analytics para contar visitas y clics de forma agregada (por ejemplo, cuántas personas tocaron el botón de la demo). Usa cookies propias de Google y no nos dice quién eres. Puedes bloquearlas desde la configuración de tu navegador.",
         "Google y WhatsApp (Meta) pueden guardar la información en servidores fuera del Perú. Esto se considera flujo transfronterizo de datos; al aceptar este aviso, lo autorizas.",
         "Solo Gustavo Ugarte tiene acceso a los datos. Si en el futuro se suma otro instructor, solo verá los datos de sus alumnos y se le informará de este aviso.",
         "Los formularios y hojas de cálculo no se comparten mediante enlaces públicos.",
