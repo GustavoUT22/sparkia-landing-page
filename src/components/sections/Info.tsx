@@ -2,9 +2,10 @@ import Image from "next/image";
 
 import { getWhatsAppUrl, siteConfig } from "@/config/site";
 import { methodSteps, prices, safetyRules } from "@/content/home";
+import { photos } from "@/content/photos";
 
 import { Icon } from "../Icon";
-import { FamilyScene, MethodScene } from "../illustrations/Scenes";
+import { Photo } from "../Photo";
 
 export function Method() {
   return (
@@ -16,7 +17,11 @@ export function Method() {
           <p>Cada clase tiene una meta clara y tiempo para practicar con el instructor.</p>
         </div>
         <div className="method-art" data-reveal>
-          <MethodScene />
+          <Photo
+            className="method-photo"
+            photo={photos.onlineClass}
+            sizes="(max-width: 760px) calc(100vw - 28px), 780px"
+          />
         </div>
         <div className="steps-grid">
           {methodSteps.map((step) => (
@@ -49,7 +54,11 @@ export function Safety() {
           <h2>La confianza también se enseña</h2>
           <p>Reglas simples y transparentes para cuidar a los alumnos y su proceso de aprendizaje.</p>
           <div className="safety-art">
-            <FamilyScene />
+            <Photo
+              className="safety-photo"
+              photo={photos.family}
+              sizes="(max-width: 760px) calc(100vw - 88px), 460px"
+            />
           </div>
         </div>
         <ul className="safety-list">

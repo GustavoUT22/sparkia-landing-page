@@ -1,12 +1,36 @@
 import type { CourseId } from "@/content/courses";
+import { coursePhotos, photos } from "@/content/photos";
 
-import { KidPeek, HeroScene, ProgramAvatar, TeenPeek } from "./illustrations/Scenes";
+import { Photo } from "./Photo";
+import { ProgramAvatar } from "./illustrations/Scenes";
 import { PythonBattle, StarGameEditor } from "./illustrations/Mockups";
+
+const heroBlocks = [
+  { label: "al presionar ▶", tone: "start" },
+  { label: "por siempre", tone: "loop" },
+  { label: "mover 10 pasos", tone: "move" },
+  { label: "si toca ★ sumar 1 punto", tone: "score" },
+];
 
 export function HeroIllustration() {
   return (
-    <div className="hero-scene-wrap">
-      <HeroScene />
+    <div className="hero-media">
+      <Photo
+        className="hero-photo"
+        photo={photos.hero}
+        sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1200px) 46vw, 560px"
+        preload
+      />
+      <div className="hero-float" aria-hidden="true">
+        <span className="hero-float-title">{"{ mi primer juego }"}</span>
+        <ul>
+          {heroBlocks.map((block) => (
+            <li key={block.label} className={`code-block ${block.tone}`}>
+              {block.label}
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   );
 }
@@ -19,58 +43,51 @@ export function ProgramArt({ type }: { type: CourseId }) {
   );
 }
 
-function KidsVisual() {
+const visualSizes = "(max-width: 760px) calc(100vw - 72px), (max-width: 1200px) 44vw, 540px";
+
+function UniTerminal() {
   return (
-    <div className="course-visual kids-visual" data-reveal>
-      <span className="visual-label">PROYECTO FINAL</span>
-      <div className="mockup-frame">
-        <StarGameEditor />
+    <div className="terminal" aria-hidden="true">
+      <div className="terminal-head">
+        <span />
+        <span />
+        <span />
       </div>
-      <KidPeek />
+      <p>
+        <i>01</i> function resolver(reto) {"{"}
+      </p>
+      <p>
+        <i>02</i>&nbsp;&nbsp; const pasos = analizar(reto);
+      </p>
+      <p>
+        <i>03</i>&nbsp;&nbsp; return practicar(pasos);
+      </p>
+      <p>
+        <i>04</i> {"}"}
+      </p>
+      <div className="terminal-result">✓ Compilado correctamente</div>
     </div>
   );
 }
 
-function TeensVisual() {
+export function CourseVisual({ id, preload = false }: { id: CourseId; preload?: boolean }) {
   return (
-    <div className="course-visual teens-visual" data-reveal>
-      <div className="mockup-frame">
-        <PythonBattle />
-      </div>
-      <TeenPeek />
-    </div>
-  );
-}
-
-function UniVisual() {
-  return (
-    <div className="course-visual uni-visual" data-reveal aria-hidden="true">
-      <div className="terminal">
-        <div className="terminal-head">
-          <span />
-          <span />
-          <span />
-        </div>
-        <p>
-          <i>01</i> function resolver(reto) {"{"}
-        </p>
-        <p>
-          <i>02</i>&nbsp;&nbsp; const pasos = analizar(reto);
-        </p>
-        <p>
-          <i>03</i>&nbsp;&nbsp; return practicar(pasos);
-        </p>
-        <p>
-          <i>04</i> {"}"}
-        </p>
-        <div className="terminal-result">✓ Compilado correctamente</div>
+    <div className={`course-visual photo-visual ${id}-visual`} data-reveal>
+      <Photo className="course-photo" photo={coursePhotos[id]} sizes={visualSizes} preload={preload} />
+      {id === "kids" && <span className="visual-label">PROYECTO FINAL</span>}
+      <div className="visual-overlay">
+        {id === "kids" && (
+          <div className="mockup-frame">
+            <StarGameEditor />
+          </div>
+        )}
+        {id === "teens" && (
+          <div className="mockup-frame">
+            <PythonBattle />
+          </div>
+        )}
+        {id === "uni" && <UniTerminal />}
       </div>
     </div>
   );
-}
-
-export function CourseVisual({ id }: { id: CourseId }) {
-  if (id === "kids") return <KidsVisual />;
-  if (id === "teens") return <TeensVisual />;
-  return <UniVisual />;
 }

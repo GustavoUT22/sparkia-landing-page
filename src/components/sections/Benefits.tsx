@@ -1,6 +1,8 @@
 import { benefits } from "@/content/home";
+import { photos } from "@/content/photos";
 
 import { BenefitArt } from "../illustrations/BenefitArt";
+import { Photo } from "../Photo";
 
 export function Benefits() {
   return (
@@ -10,6 +12,13 @@ export function Benefits() {
           <span className="section-kicker violet">BENEFICIOS</span>
           <h2>Pensado para tu hijo y tu tranquilidad</h2>
           <p>Clases prácticas, acompañadas y fáciles de coordinar para toda la familia.</p>
+        </div>
+        <div className="benefits-photo-wrap" data-reveal>
+          <Photo
+            className="benefits-photo"
+            photo={photos.benefits}
+            sizes="(max-width: 760px) calc(100vw - 40px), 1160px"
+          />
         </div>
         <ul className="benefits-grid">
           {benefits.map((benefit) => (

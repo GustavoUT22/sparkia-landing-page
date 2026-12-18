@@ -74,7 +74,7 @@ export function CourseLandingPage({ slug }: { slug: LandingSlug }) {
               </a>
             </div>
           </div>
-          <CourseVisual id={landing.visual} />
+          <CourseVisual id={landing.visual} preload />
         </div>
       </section>
 
