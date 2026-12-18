@@ -1,4 +1,4 @@
-import { WhatsAppButton } from "../Brand";
+import { DemoButton, WhatsAppButton } from "../Brand";
 import { Icon } from "../Icon";
 import { HeroIllustration } from "../Illustrations";
 
@@ -20,10 +20,8 @@ export function Hero() {
             máximo 8 alumnos.
           </p>
           <div className="hero-actions">
-            <WhatsAppButton>Reserva una clase demostrativa gratis</WhatsAppButton>
-            <a className="button button-secondary" href="#programas">
-              Ver programas <Icon name="arrow" size={19} />
-            </a>
+            <DemoButton>Reserva la demo gratis</DemoButton>
+            <WhatsAppButton>Pregunta por WhatsApp</WhatsAppButton>
           </div>
           <ul className="hero-trust" aria-label="Características">
             {trustItems.map((item) => (

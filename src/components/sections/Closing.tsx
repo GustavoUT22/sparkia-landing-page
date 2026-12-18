@@ -5,7 +5,7 @@ import { getActiveSocialLinks, getWhatsAppUrl, hasRealEmail, siteConfig } from "
 import { faqs as homeFaqs } from "@/content/home";
 import { landings, type FaqItem } from "@/content/landings";
 
-import { Logo, WhatsAppButton } from "../Brand";
+import { DemoButton, Logo, WhatsAppButton } from "../Brand";
 import { Icon, type IconName } from "../Icon";
 
 const socialIcons: Record<string, IconName> = {
@@ -67,7 +67,9 @@ export function FinalCta({
   button = "Reservar por WhatsApp",
   whatsappMessage,
   note = "Sin compromiso · Coordinación directa con padres o tutores",
+  showDemo = true,
 }: {
+  showDemo?: boolean;
   eyebrow?: string;
   heading?: string;
   text?: string;
@@ -105,7 +107,10 @@ export function FinalCta({
           )}
         </h2>
         <p>{text}</p>
-        <WhatsAppButton message={whatsappMessage}>{button}</WhatsAppButton>
+        <div className="final-cta-actions">
+          {showDemo && <DemoButton />}
+          <WhatsAppButton message={whatsappMessage}>{button}</WhatsAppButton>
+        </div>
         <small>{note}</small>
       </div>
     </section>

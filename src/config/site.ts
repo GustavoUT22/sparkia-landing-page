@@ -29,6 +29,8 @@ export const siteConfig = {
     whatsappNumber: "51966488816",
     whatsappMessage: "Hola, quisiera reservar una clase demostrativa gratis.",
     email: "talleres.codigo@gmail.com",
+    demoFormUrl: "https://forms.gle/NwayhhUWE1516tSV6",
+    whatsappOriginTag: " (WEB)",
   },
 
   social: [
@@ -56,7 +58,7 @@ export const navItems = [
 
 export function getWhatsAppUrl(message: string = siteConfig.contact.whatsappMessage): string {
   const number = siteConfig.contact.whatsappNumber.replace(/\D/g, "");
-  return `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
+  return `https://wa.me/${number}?text=${encodeURIComponent(message + siteConfig.contact.whatsappOriginTag)}`;
 }
 
 export function getWhatsAppDisplay(): string {

@@ -4,7 +4,7 @@ import { getWhatsAppUrl } from "@/config/site";
 import { getLanding, type LandingSlug } from "@/content/landings";
 import { breadcrumbSchema, buildMetadata, courseSchema, faqSchema } from "@/lib/seo";
 
-import { CheckList, WhatsAppButton } from "../Brand";
+import { CheckList, DemoButton, WhatsAppButton } from "../Brand";
 import { Icon } from "../Icon";
 import { CourseVisual } from "../Illustrations";
 import { JsonLdScript } from "../JsonLd";
@@ -68,6 +68,7 @@ export function CourseLandingPage({ slug }: { slug: LandingSlug }) {
               ))}
             </ul>
             <div className="hero-actions">
+              {landing.visual !== "uni" && <DemoButton />}
               <WhatsAppButton message={landing.cta.whatsappMessage}>{landing.cta.button}</WhatsAppButton>
               <a className="button button-secondary" href="#temario">
                 Ver temario <Icon name="arrow" size={19} />
@@ -234,6 +235,7 @@ export function CourseLandingPage({ slug }: { slug: LandingSlug }) {
         text={landing.cta.text}
         button={landing.cta.button}
         whatsappMessage={landing.cta.whatsappMessage}
+        showDemo={landing.visual !== "uni"}
         note={
           landing.visual === "uni"
             ? "Sin compromiso · Respuesta directa por WhatsApp"

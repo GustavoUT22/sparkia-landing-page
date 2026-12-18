@@ -2,7 +2,7 @@ import Link from "next/link";
 
 import { courses, type Course } from "@/content/courses";
 
-import { CheckList, WhatsAppButton } from "../Brand";
+import { CheckList, DemoButton, WhatsAppButton } from "../Brand";
 import { Icon } from "../Icon";
 import { CourseVisual, ProgramArt } from "../Illustrations";
 
@@ -67,6 +67,7 @@ function CourseCopy({ course }: { course: Course }) {
         </div>
       )}
       <div className="course-actions">
+        {course.id !== "uni" && <DemoButton />}
         <WhatsAppButton message={course.whatsappMessage}>{course.cta}</WhatsAppButton>
         <Link className="button button-secondary" href={course.page}>
           Ver temario y detalles <span className="sr-only">de {course.title}</span>

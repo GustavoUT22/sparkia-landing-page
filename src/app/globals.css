@@ -954,6 +954,12 @@
   color: #d3cee7;
   line-height: 1.7;
 }
+.final-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
 .final-cta .button:not(.button-whatsapp) {
   background: white;
   color: var(--violet);

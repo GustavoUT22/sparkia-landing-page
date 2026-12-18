@@ -73,6 +73,27 @@ export function WhatsAppButton({
   );
 }
 
+export function DemoButton({
+  children = "Reserva la demo gratis",
+  className = "",
+}: {
+  children?: ReactNode;
+  className?: string;
+}) {
+  return (
+    <a
+      className={`button button-primary ${className}`}
+      href={siteConfig.contact.demoFormUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      {children}
+      <Icon name="arrow" size={19} />
+      <span className="sr-only"> (se abre el formulario en una nueva pestaña)</span>
+    </a>
+  );
+}
+
 export function CheckList({ items }: { items: string[] }) {
   return (
     <ul className="check-list">
