@@ -32,7 +32,7 @@ export const siteConfig = {
   },
 
   social: [
-    { label: "Facebook", href: "" },
+    { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61597016162890" },
     { label: "Instagram", href: "https://www.instagram.com/sparkia.academy/" },
     { label: "TikTok", href: "https://www.tiktok.com/@sparkia.academy" },
     { label: "YouTube", href: "https://www.youtube.com/@SparkiaAcademy" },
