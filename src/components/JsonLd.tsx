@@ -1,6 +1,6 @@
 import { courses } from "@/content/courses";
 import { getLanding } from "@/content/landings";
-import { organizationSchema } from "@/lib/seo";
+import { organizationSchema, websiteSchema } from "@/lib/seo";
 
 export function JsonLdScript({ data }: { data: object | object[] }) {
   const items = Array.isArray(data) ? data : [data];
@@ -25,5 +25,5 @@ export function JsonLd() {
       return { name: landing.courseName, description: landing.lead, path: landing.path };
     }),
   ];
-  return <JsonLdScript data={organizationSchema(catalog)} />;
+  return <JsonLdScript data={[organizationSchema(catalog), websiteSchema()]} />;
 }

@@ -94,6 +94,27 @@ function providerSchema() {
   };
 }
 
+export function authorSchema() {
+  return {
+    "@type": "Person",
+    name: siteConfig.instructor.name,
+    jobTitle: `Instructor de ${siteConfig.name}`,
+    url: absoluteUrl(INSTRUCTOR_PATH),
+    worksFor: { "@id": organizationId },
+  };
+}
+
+export function websiteSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: siteConfig.name,
+    url: siteConfig.url,
+    inLanguage: "es-PE",
+    publisher: { "@id": organizationId },
+  };
+}
+
 export function organizationSchema(courses: { name: string; description: string; path: string }[]) {
   const sameAs = getActiveSocialLinks().map((link) => link.href);
   return {
@@ -103,7 +124,7 @@ export function organizationSchema(courses: { name: string; description: string;
     name: siteConfig.name,
     description: siteConfig.description,
     url: siteConfig.url,
-    logo: absoluteUrl("/icon.svg"),
+    logo: absoluteUrl(LOGO_PATH),
     ...(hasRealEmail() ? { email: siteConfig.contact.email } : {}),
     telephone: `+${siteConfig.contact.whatsappNumber.replace(/\D/g, "")}`,
     areaServed: { "@type": "Country", name: "Perú" },
@@ -190,7 +211,7 @@ export function articleSchema(article: {
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     url,
     image: `${url}/opengraph-image`,
-    author: providerSchema(),
+    author: authorSchema(),
     publisher: providerSchema(),
   };
 }

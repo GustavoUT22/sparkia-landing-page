@@ -3,7 +3,8 @@ import Link from "next/link";
 import { countWords } from "@/content/blocks";
 import { getGuia, guias, type GuiaSlug } from "@/content/guias";
 import type { LegalPage } from "@/content/legal";
-import { articleSchema, breadcrumbSchema, buildMetadata } from "@/lib/seo";
+import { siteConfig } from "@/config/site";
+import { articleSchema, breadcrumbSchema, buildMetadata, INSTRUCTOR_PATH } from "@/lib/seo";
 
 import { ContentBlocks } from "../ContentBlocks";
 import { Icon } from "../Icon";
@@ -110,7 +111,14 @@ export function GuiaPage({ slug }: { slug: GuiaSlug }) {
               <h1>{guia.title}</h1>
               <p className="page-lead">{guia.description}</p>
               <p className="article-meta">
-                Publicado el <time dateTime={guia.datePublished}>{formatDate(guia.datePublished)}</time>
+                Por <Link href={INSTRUCTOR_PATH}>{siteConfig.instructor.name}</Link>, instructor de{" "}
+                {siteConfig.name} · Publicado el{" "}
+                <time dateTime={guia.datePublished}>{formatDate(guia.datePublished)}</time>
+                {guia.dateModified !== guia.datePublished && (
+                  <>
+                    {" · "}Actualizado el <time dateTime={guia.dateModified}>{formatDate(guia.dateModified)}</time>
+                  </>
+                )}
                 {" · "}
                 {minutes} min de lectura
               </p>
