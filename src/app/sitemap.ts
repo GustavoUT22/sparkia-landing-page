@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-import { absoluteUrl } from "@/config/site";
+import { absoluteUrl, COURSES_HUB_PATH } from "@/config/site";
 import { guias } from "@/content/guias";
 import { condiciones, privacidad } from "@/content/legal";
 import { landings } from "@/content/landings";
@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     entry("/", "monthly", 1),
+    entry(COURSES_HUB_PATH, "monthly", 0.9),
     ...landings.map((landing) => entry(landing.path, "monthly", 0.9)),
     entry("/guias", "weekly", 0.7),
     ...guias.map((guia) => entry(guia.path, "monthly", 0.6, guia.dateModified)),

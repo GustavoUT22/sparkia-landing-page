@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { getActiveSocialLinks, getWhatsAppUrl, hasRealEmail, siteConfig } from "@/config/site";
+import { COURSES_HUB_PATH, getActiveSocialLinks, getWhatsAppUrl, hasRealEmail, siteConfig } from "@/config/site";
 import { faqs as homeFaqs } from "@/content/home";
 import { landings, type FaqItem } from "@/content/landings";
 
@@ -128,6 +128,7 @@ export function Footer() {
         </div>
         <nav aria-label="Cursos">
           <b>Cursos</b>
+          <Link href={COURSES_HUB_PATH}>Todos los cursos</Link>
           {landings.map((landing) => (
             <Link key={landing.slug} href={landing.path}>
               {landing.breadcrumb}

@@ -127,6 +127,19 @@ export function organizationSchema(courses: { name: string; description: string;
   };
 }
 
+export function courseListSchema(courses: Pick<CourseLanding, "courseName" | "path">[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: courses.map((course, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: course.courseName,
+      url: absoluteUrl(course.path),
+    })),
+  };
+}
+
 export function courseSchema(landing: CourseLanding) {
   const url = absoluteUrl(landing.path);
   const offers = landing.price.options.map((option) => ({

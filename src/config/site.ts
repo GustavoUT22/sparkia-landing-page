@@ -47,6 +47,8 @@ export const siteConfig = {
   },
 } as const;
 
+export const COURSES_HUB_PATH = "/cursos";
+
 export const navItems = [
   { label: "Kids", href: "/#kids" },
   { label: "Teens", href: "/#teens" },

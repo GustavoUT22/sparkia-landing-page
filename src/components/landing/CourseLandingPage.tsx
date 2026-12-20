@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { getWhatsAppUrl } from "@/config/site";
+import { COURSES_HUB_PATH, getWhatsAppUrl } from "@/config/site";
 import { getLanding, type LandingSlug } from "@/content/landings";
 import { breadcrumbSchema, buildMetadata, courseSchema, faqSchema } from "@/lib/seo";
 
@@ -23,7 +23,7 @@ function crumbs(slug: LandingSlug) {
   const landing = getLanding(slug);
   const base = [{ name: "Inicio", path: "/" }];
   if (landing.path.startsWith("/cursos/")) {
-    return [...base, { name: "Cursos", path: "/#programas" }, { name: landing.breadcrumb, path: landing.path }];
+    return [...base, { name: "Cursos", path: COURSES_HUB_PATH }, { name: landing.breadcrumb, path: landing.path }];
   }
   return [...base, { name: landing.breadcrumb, path: landing.path }];
 }
@@ -41,13 +41,12 @@ export function landingMetadata(slug: LandingSlug) {
 export function CourseLandingPage({ slug }: { slug: LandingSlug }) {
   const landing = getLanding(slug);
   const breadcrumbItems = crumbs(slug);
-  const schemaCrumbs = breadcrumbItems.filter((item) => !item.path.includes("#"));
   const sessionCols = landing.syllabus.sessions.length < 4 ? "cols-2" : "";
 
   return (
     <PageShell>
       <JsonLdScript
-        data={[courseSchema(landing), faqSchema(landing.faqs), breadcrumbSchema(schemaCrumbs)]}
+        data={[courseSchema(landing), faqSchema(landing.faqs), breadcrumbSchema(breadcrumbItems)]}
       />
 
       <section className="page-hero">
