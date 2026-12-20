@@ -69,7 +69,7 @@ Todas son estáticas (se generan al compilar) y tienen su propia imagen para com
 ## Checklist SEO para el dueño
 
 1. En Vercel, en Settings > Environment Variables, define:
-   - `NEXT_PUBLIC_SITE_URL` con la URL pública sin barra final (por ahora `https://sparkia-landing-page.vercel.app`). Sin esta variable, el canonical, el sitemap y las imágenes apuntan a `localhost`.
+   - `NEXT_PUBLIC_SITE_URL` con la URL pública sin barra final (por ahora `https://sparkia-academy.vercel.app`). Sin esta variable, el canonical, el sitemap y las imágenes apuntan a `localhost`.
    - `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` con el código de la etiqueta HTML que da Google Search Console (solo el valor de `content`). Si está vacía, la etiqueta no se publica.
    - Vuelve a desplegar después de cambiarlas.
 2. En [Google Search Console](https://search.google.com/search-console) agrega la propiedad con el prefijo de URL, verifícala con la etiqueta HTML y envía `/sitemap.xml` en la sección Sitemaps.
