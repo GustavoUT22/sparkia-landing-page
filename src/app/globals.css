@@ -151,6 +151,7 @@
   font-size: 12px;
 }
 .menu-button {
+  order: 1;
   display: none;
   border: 0;
   color: var(--ink);

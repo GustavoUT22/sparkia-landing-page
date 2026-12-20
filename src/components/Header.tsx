@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import { navItems } from "@/config/site";
 
@@ -9,11 +9,14 @@ import { Icon } from "./Icon";
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     if (!menuOpen) return;
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setMenuOpen(false);
+      if (event.key !== "Escape") return;
+      setMenuOpen(false);
+      menuButtonRef.current?.focus();
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
@@ -25,6 +28,17 @@ export function Header() {
     <header className="header">
       <div className="container nav-wrap">
         <Logo />
+        <button
+          ref={menuButtonRef}
+          type="button"
+          className="menu-button"
+          onClick={() => setMenuOpen((open) => !open)}
+          aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}
+          aria-expanded={menuOpen}
+          aria-controls="menu-principal"
+        >
+          <Icon name={menuOpen ? "x" : "menu"} />
+        </button>
         <nav
           id="menu-principal"
           className={`nav ${menuOpen ? "open" : ""}`}
@@ -37,16 +51,6 @@ export function Header() {
           ))}
         </nav>
         <WhatsAppButton className="nav-cta">Escríbenos por WhatsApp</WhatsAppButton>
-        <button
-          type="button"
-          className="menu-button"
-          onClick={() => setMenuOpen((open) => !open)}
-          aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}
-          aria-expanded={menuOpen}
-          aria-controls="menu-principal"
-        >
-          <Icon name={menuOpen ? "x" : "menu"} />
-        </button>
       </div>
     </header>
   );
