@@ -82,7 +82,7 @@ export function CourseLandingPage({ slug }: { slug: LandingSlug }) {
       <section className="page-section white">
         <div className="container two-col">
           <div className="section-heading" data-reveal>
-            <span className={`section-kicker ${landing.tone}`}>{landing.breadcrumb.toUpperCase()}</span>
+            <span className={`section-kicker ${landing.tone}`}>{landing.breadcrumb}</span>
             <h2>{landing.intro.heading}</h2>
             {landing.intro.paragraphs.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
@@ -98,7 +98,7 @@ export function CourseLandingPage({ slug }: { slug: LandingSlug }) {
       <section className="page-section alt">
         <div className="container two-col">
           <div className="outcome-box" data-reveal>
-            <h2 className="mini-title">{landing.objectives.heading.toUpperCase()}</h2>
+            <h2 className="mini-title">{landing.objectives.heading}</h2>
             <CheckList items={landing.objectives.items} />
           </div>
           {landing.project ? (
@@ -125,7 +125,7 @@ export function CourseLandingPage({ slug }: { slug: LandingSlug }) {
       <section className="page-section white" id="temario">
         <div className="container">
           <div className="section-heading centered" data-reveal>
-            <span className="section-kicker violet">TEMARIO</span>
+            <span className="section-kicker violet">Temario</span>
             <h2>{landing.syllabus.heading}</h2>
             {landing.syllabus.note && <p>{landing.syllabus.note}</p>}
           </div>
@@ -146,7 +146,7 @@ export function CourseLandingPage({ slug }: { slug: LandingSlug }) {
       <section className="page-section alt">
         <div className="container">
           <div className="section-heading centered" data-reveal>
-            <span className="section-kicker violet">FORMATO</span>
+            <span className="section-kicker violet">Formato</span>
             <h2>{landing.format.heading}</h2>
             {landing.format.note && <p>{landing.format.note}</p>}
           </div>
@@ -179,7 +179,7 @@ export function CourseLandingPage({ slug }: { slug: LandingSlug }) {
       <section className="pricing-section" id="precio">
         <div className="container">
           <div className="section-heading centered" data-reveal>
-            <span className="section-kicker violet">INVERSIÓN</span>
+            <span className="section-kicker violet">Inversión</span>
             <h2>{landing.price.heading}</h2>
           </div>
           <div className="pricing-grid compact">
@@ -246,7 +246,7 @@ export function CourseLandingPage({ slug }: { slug: LandingSlug }) {
       <section className="page-section white related-section">
         <div className="container">
           <div className="section-heading" data-reveal>
-            <span className="section-kicker violet">TAMBIÉN TE PUEDE INTERESAR</span>
+            <span className="section-kicker violet">También te puede interesar</span>
             <h2>Sigue explorando</h2>
           </div>
           <ul className="related-grid">

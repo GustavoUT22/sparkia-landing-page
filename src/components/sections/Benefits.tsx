@@ -9,7 +9,7 @@ export function Benefits() {
     <section className="benefits-section" id="beneficios">
       <div className="container">
         <div className="section-heading centered" data-reveal>
-          <span className="section-kicker violet">BENEFICIOS</span>
+          <span className="section-kicker violet">Beneficios</span>
           <h2>Pensado para tu hijo y tu tranquilidad</h2>
           <p>Clases prácticas, acompañadas y fáciles de coordinar para toda la familia.</p>
         </div>

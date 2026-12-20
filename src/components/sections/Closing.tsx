@@ -37,7 +37,7 @@ export function Faq({
             height={72}
             unoptimized
           />
-          <span className="section-kicker violet">PREGUNTAS FRECUENTES</span>
+          <span className="section-kicker violet">Preguntas frecuentes</span>
           <h2>{heading}</h2>
           <p>{text}</p>
           <WhatsAppButton message={whatsappMessage}>Hacer una pregunta</WhatsAppButton>

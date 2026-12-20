@@ -25,7 +25,7 @@ export const courses: Course[] = [
     anchor: "kids",
     page: "/cursos/kids-scratch-videojuegos",
     quick: { eyebrow: "8–12 años", title: "Kids", text: "Scratch y videojuegos" },
-    kicker: "PROGRAMA KIDS · 8 A 12 AÑOS",
+    kicker: "Programa Kids · 8 a 12 años",
     kickerTone: "lime",
     title: "Crea tu primer videojuego con Scratch",
     summary:
@@ -35,7 +35,7 @@ export const courses: Course[] = [
       { icon: "clock", label: "8 sesiones de 1 hora" },
       { icon: "calendar", label: "Sáb. y dom. 9:00–10:00" },
     ],
-    outcomesTitle: "LO QUE LOGRARÁ TU HIJO",
+    outcomesTitle: "Lo que logrará tu hijo",
     outcomes: [
       "Crear un juego con personajes, puntaje y vidas",
       "Entender secuencias, eventos y decisiones",
@@ -50,7 +50,7 @@ export const courses: Course[] = [
     anchor: "teens",
     page: "/cursos/teens-python-mini-rpg",
     quick: { eyebrow: "13–17 años", title: "Teens", text: "Python y mini-RPG" },
-    kicker: "PROGRAMA TEENS · 13 A 17 AÑOS",
+    kicker: "Programa Teens · 13 a 17 años",
     kickerTone: "violet",
     title: "Python desde cero: crea tu mini-RPG",
     summary:
@@ -80,7 +80,7 @@ export const courses: Course[] = [
       title: "Universitarios",
       text: "Lógica y algoritmos",
     },
-    kicker: "PARA UNIVERSITARIOS",
+    kicker: "Para universitarios",
     kickerTone: "navy",
     title: "Lógica de programación y algoritmos",
     summary:

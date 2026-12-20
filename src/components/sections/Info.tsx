@@ -12,7 +12,7 @@ export function Method() {
     <section className="method-section" id="metodo">
       <div className="container">
         <div className="section-heading centered" data-reveal>
-          <span className="section-kicker violet">CÓMO ENSEÑAMOS</span>
+          <span className="section-kicker violet">Cómo enseñamos</span>
           <h2>Aprender haciendo, con acompañamiento real</h2>
           <p>Cada clase tiene una meta clara y tiempo para practicar con el instructor.</p>
         </div>
@@ -50,7 +50,7 @@ export function Safety() {
           <div className="shield-icon">
             <Icon name="shield" size={30} />
           </div>
-          <span className="section-kicker lavender">PARA MADRES, PADRES Y TUTORES</span>
+          <span className="section-kicker lavender">Para madres, padres y tutores</span>
           <h2>La confianza también se enseña</h2>
           <p>Reglas simples y transparentes para cuidar a los alumnos y su proceso de aprendizaje.</p>
           <div className="safety-art">
@@ -81,7 +81,7 @@ export function Pricing() {
     <section className="pricing-section" id="precios">
       <div className="container">
         <div className="section-heading centered" data-reveal>
-          <span className="section-kicker violet">PRECIOS REFERENCIALES</span>
+          <span className="section-kicker violet">Precios referenciales</span>
           <h2>Opciones claras para empezar</h2>
           <p>Confirma horarios, vacantes y precio final por WhatsApp.</p>
         </div>
@@ -144,7 +144,7 @@ export function Instructor() {
           </div>
         )}
         <div className="instructor-copy">
-          <span className="section-kicker lime">CONOCE AL INSTRUCTOR</span>
+          <span className="section-kicker lime">Conoce al instructor</span>
           <h2>Hola, soy {instructor.name}</h2>
           <p>
             Soy desarrollador de software y enseño programación a niños, jóvenes y adultos desde

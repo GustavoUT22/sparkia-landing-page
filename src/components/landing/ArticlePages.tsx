@@ -38,7 +38,7 @@ function GuideCard({ slug }: { slug: GuiaSlug }) {
   const guia = getGuia(slug);
   return (
     <Link className="related-card guide-card" href={guia.path}>
-      <span className="section-kicker violet">{guia.audience.toUpperCase()}</span>
+      <span className="section-kicker violet">{guia.audience}</span>
       <b>{guia.title}</b>
       <span>{guia.description}</span>
       <span className="text-link">
@@ -139,7 +139,7 @@ export function GuiaPage({ slug }: { slug: GuiaSlug }) {
       <section className="page-section alt related-section">
         <div className="container">
           <div className="section-heading" data-reveal>
-            <span className="section-kicker violet">MÁS GUÍAS</span>
+            <span className="section-kicker violet">Más guías</span>
             <h2>Sigue leyendo</h2>
           </div>
           <ul className="related-grid">
