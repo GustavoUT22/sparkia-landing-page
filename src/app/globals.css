@@ -762,8 +762,8 @@
 }
 .price-note {
   text-align: center;
-  color: #817c90;
-  font-size: 11px;
+  color: var(--ink-muted);
+  font-size: 13px;
   margin-top: 24px;
 }
 
