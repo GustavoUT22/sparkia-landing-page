@@ -19,11 +19,14 @@ export function RevealObserver() {
       { threshold: 0.12 },
     );
 
-    document.querySelectorAll<HTMLElement>("[data-reveal]").forEach((item) => {
-      if (item.getBoundingClientRect().top < window.innerHeight) return;
+    const viewportHeight = window.innerHeight;
+    const belowTheFold = Array.from(document.querySelectorAll<HTMLElement>("[data-reveal]")).filter(
+      (item) => item.getBoundingClientRect().top >= viewportHeight,
+    );
+    for (const item of belowTheFold) {
       item.classList.add("reveal-pending");
       observer.observe(item);
-    });
+    }
 
     return () => observer.disconnect();
   }, []);

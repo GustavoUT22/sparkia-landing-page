@@ -1145,6 +1145,8 @@
   }
   .header {
     height: 68px;
+    backdrop-filter: none;
+    background: rgba(251, 251, 254, 0.97);
   }
   .nav {
     top: 68px;
