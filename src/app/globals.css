@@ -1320,8 +1320,8 @@
   font-size: 13px;
   line-height: 1.7;
 }
-[id] {
-  scroll-margin-top: 90px;
+html {
+  scroll-padding-top: 90px;
 }
 :focus-visible {
   outline: 3px solid var(--violet);
