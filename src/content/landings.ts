@@ -61,7 +61,7 @@ export const landings: CourseLanding[] = [
     breadcrumb: "Kids: videojuegos con Scratch",
     courseName: "Crea tu primer videojuego con Scratch",
     seo: {
-      title: "Curso de videojuegos para niños con Scratch online",
+      title: "Curso de Scratch y videojuegos para niños",
       description:
         "Clases de programación para niños de 8 a 12 años: tu hijo crea su propio videojuego con Scratch. Online en vivo, fines de semana, máximo 8 alumnos.",
       ogTitle: "Curso de videojuegos para niños con Scratch",
@@ -225,7 +225,7 @@ export const landings: CourseLanding[] = [
     breadcrumb: "Teens: Python y mini-RPG",
     courseName: "Python desde cero: crea tu mini-RPG",
     seo: {
-      title: "Python para adolescentes: crea tu videojuego RPG online",
+      title: "Python para adolescentes: crea tu mini-RPG",
       description:
         "Programación de videojuegos para adolescentes de 13 a 17 años: tu hijo aprende Python desde cero y crea su mini-RPG. Online en vivo, máximo 8 alumnos.",
       ogTitle: "Python para adolescentes: crea tu mini-RPG",
@@ -389,7 +389,7 @@ export const landings: CourseLanding[] = [
     breadcrumb: "Universitarios: lógica y algoritmos",
     courseName: "Lógica de programación y algoritmos",
     seo: {
-      title: "Refuerzo de programación para universitarios: algoritmos",
+      title: "Lógica y algoritmos para universitarios",
       description:
         "Refuerzo de programación para universitarios de primeros ciclos: lógica, pseudocódigo y algoritmos en Python con práctica tipo examen. Clases online en vivo.",
       ogTitle: "Lógica de programación y algoritmos",
@@ -538,7 +538,7 @@ export const landings: CourseLanding[] = [
     breadcrumb: "Taller de videojuegos con IA",
     courseName: "Taller: Videojuegos con IA",
     seo: {
-      title: "Taller de videojuegos con inteligencia artificial para niños",
+      title: "Taller de videojuegos con IA para niños",
       description:
         "Taller online para niños de 8 a 12 años: entrenan una IA con gestos de la mano y la usan para mover su videojuego. 2 sesiones en vivo, sin cuentas para el niño.",
       ogTitle: "Taller de videojuegos con inteligencia artificial",
@@ -677,7 +677,7 @@ export const landings: CourseLanding[] = [
     breadcrumb: "Clases particulares",
     courseName: "Clases particulares de programación",
     seo: {
-      title: "Clases particulares de programación online en Perú",
+      title: "Clases particulares de programación online",
       description:
         "Clases particulares de programación online: lógica, Python, Java, C#, JavaScript y SQL. Preparación para exámenes y guía en proyectos. S/35 la hora.",
       ogTitle: "Clases particulares de programación",

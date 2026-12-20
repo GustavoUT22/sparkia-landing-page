@@ -3,6 +3,7 @@ import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 
 import { Analytics } from "@/components/Analytics";
 import { siteConfig } from "@/config/site";
+import { DEFAULT_TITLE, TITLE_SUFFIX } from "@/lib/seo";
 
 import "./globals.css";
 
@@ -19,17 +20,16 @@ const headingFont = Plus_Jakarta_Sans({
   display: "swap",
 });
 
-const title = `${siteConfig.name} | Programación y videojuegos online para niños y jóvenes`;
+const title = DEFAULT_TITLE;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
     default: title,
-    template: `%s | ${siteConfig.name}`,
+    template: `%s${TITLE_SUFFIX}`,
   },
   description: siteConfig.description,
   applicationName: siteConfig.name,
-  alternates: { canonical: "/", languages: { "es-PE": "/" } },
   openGraph: {
     type: "website",
     locale: siteConfig.locale,

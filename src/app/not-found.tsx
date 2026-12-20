@@ -7,6 +7,7 @@ import { PageShell } from "@/components/PageShell";
 
 export const metadata = {
   title: "Página no encontrada",
+  description: "La página que buscas no existe o cambió de dirección. Revisa nuestros cursos de programación para niños, adolescentes y universitarios.",
 };
 
 export default function NotFound() {

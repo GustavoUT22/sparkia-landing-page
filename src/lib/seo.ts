@@ -5,6 +5,16 @@ import type { CourseLanding, FaqItem } from "@/content/landings";
 
 export const organizationId = `${siteConfig.url}/#organizacion`;
 
+export const TITLE_SUFFIX = ` | ${siteConfig.name}`;
+export const DEFAULT_TITLE = `${siteConfig.name} | Programación y videojuegos para niños`;
+export const MAX_TITLE_LENGTH = 60;
+export const LOGO_PATH = "/logo-512.png";
+export const INSTRUCTOR_PATH = "/#instructor";
+
+export function formatPageTitle(title: string): string {
+  return `${title}${TITLE_SUFFIX}`;
+}
+
 type PageSeo = {
   title: string;
   description: string;
@@ -30,10 +40,7 @@ export function buildMetadata({
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
-    alternates: {
-      canonical: path,
-      languages: { "es-PE": path },
-    },
+    alternates: { canonical: path },
     openGraph: {
       type,
       locale: siteConfig.locale,

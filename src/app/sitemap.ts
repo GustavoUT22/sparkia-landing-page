@@ -16,7 +16,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency,
     priority,
     ...(lastModified ? { lastModified } : {}),
-    alternates: { languages: { "es-PE": absoluteUrl(path) } },
   });
 
   return [

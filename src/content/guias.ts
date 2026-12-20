@@ -25,7 +25,7 @@ export const guias: Guia[] = [
     slug: "mi-hijo-quiere-crear-videojuegos",
     path: "/guias/mi-hijo-quiere-crear-videojuegos",
     title: "Mi hijo quiere crear videojuegos: ¿por dónde empezar?",
-    seoTitle: "Mi hijo quiere crear videojuegos: por dónde empezar",
+    seoTitle: "Mi hijo quiere crear videojuegos",
     description:
       "Guía para madres y padres: cómo ayudar a tu hijo a pasar de jugar a crear videojuegos, qué herramientas gratuitas usar según su edad y qué esperar al inicio.",
     audience: "Madres y padres",
@@ -129,7 +129,7 @@ export const guias: Guia[] = [
     slug: "a-que-edad-puede-un-nino-empezar-a-programar",
     path: "/guias/a-que-edad-puede-un-nino-empezar-a-programar",
     title: "¿A qué edad puede un niño empezar a programar?",
-    seoTitle: "¿A qué edad puede un niño empezar a programar?",
+    seoTitle: "¿A qué edad puede un niño programar?",
     description:
       "Qué tener en cuenta para decidir si tu hijo está listo para aprender programación: lectura, motivación y herramientas adecuadas para cada etapa, sin presiones.",
     audience: "Madres y padres",
@@ -238,7 +238,7 @@ export const guias: Guia[] = [
     slug: "scratch-o-python-con-que-empezar",
     path: "/guias/scratch-o-python-con-que-empezar",
     title: "Scratch o Python: ¿con qué debería empezar mi hijo?",
-    seoTitle: "Scratch o Python: ¿con qué debería empezar mi hijo?",
+    seoTitle: "Scratch o Python: ¿con cuál empezar?",
     description:
       "Diferencias entre Scratch y Python para que elijas con qué empiece tu hijo según su edad, su experiencia y lo que quiere crear. Ventajas reales de cada opción.",
     audience: "Madres y padres",
@@ -344,7 +344,7 @@ export const guias: Guia[] = [
     slug: "vacaciones-utiles-online-curso-de-programacion",
     path: "/guias/vacaciones-utiles-online-curso-de-programacion",
     title: "Vacaciones útiles online: cómo elegir un curso de programación para tu hijo",
-    seoTitle: "Vacaciones útiles 2027 online: cómo elegir un curso",
+    seoTitle: "Vacaciones útiles online 2027: cómo elegir",
     description:
       "Qué revisar antes de inscribir a tu hijo en un curso de programación online para vacaciones útiles 2027: horarios, grupos, proyecto final, privacidad y costos.",
     audience: "Madres y padres",
@@ -444,7 +444,7 @@ export const guias: Guia[] = [
     slug: "como-prepararte-examen-programacion-universidad",
     path: "/guias/como-prepararte-examen-programacion-universidad",
     title: "Cómo prepararte para tu examen de programación en la universidad",
-    seoTitle: "Cómo prepararte para tu examen de programación",
+    seoTitle: "Cómo preparar tu examen de programación",
     description:
       "Plan para tu examen de programación o algoritmos en la universidad: qué repasar, cómo practicar con tiempo límite y cómo usar la IA sin depender de ella.",
     audience: "Universitarios",

@@ -6,12 +6,11 @@ import { Benefits } from "@/components/sections/Benefits";
 import { Courses, QuickPrograms } from "@/components/sections/Courses";
 import { Hero } from "@/components/sections/Hero";
 import { Method, Pricing, Safety } from "@/components/sections/Info";
-import { siteConfig } from "@/config/site";
 import { faqs } from "@/content/home";
-import { buildMetadata, faqSchema } from "@/lib/seo";
+import { buildMetadata, DEFAULT_TITLE, faqSchema } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: `${siteConfig.name} | Clases de programación y videojuegos para niños`,
+  title: DEFAULT_TITLE,
   absoluteTitle: true,
   description:
     "Cursos de programación online en Perú: tu hijo crea videojuegos con Scratch (8-12) o Python (13-17). Clases en vivo, fines de semana, máximo 8 alumnos.",
